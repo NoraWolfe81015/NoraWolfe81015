@@ -1,25 +1,25 @@
-# Hey, I'm NoraWolfe81015 🌙
+# Howdy, I'm NoraWolfe81015 ⌨️
 
-Machine learning engineer. Make it work, make it right, make it fast.
+Indie hacker who never far from reading papers
 
-> test bio
+> Good morning! I'm a mobile developer who enjoys reading papers. Czech & Lithuanian speaker. Diving into OCaml. 🎧 🔐
 
-### A few things about me
+### Quick intro
 
-- 🎯 Interested in CLI design and side projects
-- ⚡ Fun fact: I think naming things is the hard part.
-- 🗣️ Speaks Turkish, Greek & a bit of Vietnamese
-- 💬 Ask me about CLI design
+- 💬 Ask me about self-hosting
+- ⚡ Fun fact: I enjoy reading other people's dotfiles.
+- 🌱 Learning Swedish and Finnish
+- 🎯 Interested in self-hosting and Python
 
-### What I'm up to
+### Currently
 
-- 🔨 Building a small CLI tool
-- 📚 Learning Kotlin and Haskell
+- 🔨 Building a home lab setup
+- 📚 Learning Lua and Haskell
 
 ### Toolbox
 
-`Go & PostgreSQL` · `SQL & PostgreSQL` · `Kotlin` · `Swift` · `Zig` · `TypeScript & Node.js`
+`Elixir` · `Ruby` · `Python` · `Perl` · `Python & FastAPI` · `Dart`
 
-### Away from the keyboard
+---
 
-Enjoys piano and music. Trying to keep the plants alive.
+_The best way to predict the future is to invent it. — Alan Kay_
