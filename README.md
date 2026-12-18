@@ -1,27 +1,25 @@
-# Hey, I'm NoraWolfe81015
+# Hey, I'm NoraWolfe81015 🌙
 
-Hobbyist developer. Creating with code.
+Machine learning engineer. Make it work, make it right, make it fast.
 
-### Quick intro
+> test bio
 
-- 🔭 Currently building a tool that scratches my own itch
-- 🌱 Learning Bulgarian and Malay
-- 🎯 Interested in open source and distributed systems
-- 💬 Ask me about open source
+### A few things about me
+
+- 🎯 Interested in CLI design and side projects
+- ⚡ Fun fact: I think naming things is the hard part.
+- 🗣️ Speaks Turkish, Greek & a bit of Vietnamese
+- 💬 Ask me about CLI design
 
 ### What I'm up to
 
-- 🔨 Building a game prototype
-- 📚 Learning SQL and C#
+- 🔨 Building a small CLI tool
+- 📚 Learning Kotlin and Haskell
 
-### Daily drivers
+### Toolbox
 
-`Python & pandas` · `JavaScript & React` · `C++` · `Perl` · `JavaScript & Node.js` · `R`
+`Go & PostgreSQL` · `SQL & PostgreSQL` · `Kotlin` · `Swift` · `Zig` · `TypeScript & Node.js`
 
-### Off-screen
+### Away from the keyboard
 
-Loves bouldering and swimming. Collecting hobbies faster than time.
-
----
-
-_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
+Enjoys piano and music. Trying to keep the plants alive.
